@@ -38,7 +38,7 @@ st.markdown(
 # ------------------------------------------------------------------
 # 원본 HTML 로드 & 렌더링
 # ------------------------------------------------------------------
-HTML_FILE = Path(__file__).parent / "mockup_factory.html"
+HTML_FILE = Path(__file__).parent / "목업팩토리.html"
 
 if not HTML_FILE.exists():
     st.error(
